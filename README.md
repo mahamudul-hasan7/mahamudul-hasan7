@@ -36,6 +36,10 @@
 
 ## Featured Build · ShareBite BD
 
+![ShareBite BD donor dashboard showing an active rescue and donation metrics](./assets/sharebite-donor-dashboard.webp)
+
+*Donor dashboard running locally with sample data.*
+
 A bilingual platform that connects food donors, NGOs, and volunteers to rescue surplus food in Dhaka. Donors list available food, NGOs claim it, and volunteers handle pickup and delivery.
 
 **Built with** Next.js, TypeScript, Prisma, and PostgreSQL.
