@@ -28,21 +28,6 @@
 
 </div>
 
-<!-- ===== End Intro ===== -->
-
-<p align="center">
-  <a href="https://mahamud.xyz">Portfolio ↗</a>
-</p>
-
-## About & Tools
-
-I'm a CSE undergraduate in Bangladesh. I build full-stack web apps and explore UI design, cybersecurity, and game development.
-
-**Tools:** JavaScript, TypeScript, React, Next.js, PHP, MySQL, PostgreSQL, and Figma.
-
-## Projects
-
-[ShareBite BD](https://github.com/mahamudul-hasan7/shearbitebd) · [Smart City](https://github.com/mahamudul-hasan7/smart_city) · [FYDP Team Website](https://github.com/mahamudul-hasan7/FYDP-Project-info-and-management-website) · [NagarAI](https://github.com/mahamudul-hasan7/NagarAI)
 
 ## Contribution Activity
 
