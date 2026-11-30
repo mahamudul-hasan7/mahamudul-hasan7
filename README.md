@@ -1,89 +1,35 @@
-<!-- ===== Professional Developer Intro ===== -->
-
-<div align="center">
-  <div>
-    <img
-      src="./assets/name.svg"
-      width="520"
-      alt="Mahamudul Hasan"
-    />
-  </div>
-  <div>
-    <a href="https://git.io/typing-svg">
-      <img
-        src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2400&pause=1400&color=8B949E&center=true&vCenter=true&width=900&height=30&repeat=true&lines=%3E+current_focus%3A+Software+%26+Web+Development;%3E+building%3A+Practical+Digital+Products;%3E+exploring%3A+Game+Development+%26+Interactive+Systems;%3E+learning%3A+Cybersecurity+%26+Secure+Engineering;%3E+direction%3A+Build.+Design.+Secure.+Create."
-        alt="Development focus"
-      />
-    </a>
-  </div>
-
-
-<br/><br/>
-
-<img
-  src="./assets/codinggif.gif"
-  width="320"
-  alt="Developer coding animation"
-/>
-
-</div>
-
-<!-- ===== End Intro ===== -->
-
-<br/>
+<h1 align="center">
+  <img src="./assets/name.svg" width="520" alt="Mahamudul Hasan" />
+</h1>
 
 <p align="center">
-  <a href="https://github.com/mahamudul-hasan7">
-    <img src="https://img.shields.io/badge/GitHub-My_Profile-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile">
-  </a>
-  &nbsp;
-  <a href="mahamud.xyz">
-    <img src="https://img.shields.io/badge/Portfolio-View-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
-  </a>
+  CSE undergraduate in Bangladesh building full-stack web applications.
 </p>
 
-## 🧑‍💻 About Me
+<p align="center">
+  <a href="https://mahamud.xyz">Portfolio</a>
+</p>
 
-```javascript
-const mahamudul = {
-    name: "Mahamudul Hasan",
-    location: "Bangladesh 🇧🇩",
+## Featured Projects
 
-    currentFocus: [
-        "Software Development",
-        "Web Development",
-        "Creative UI & Design"
-    ],
+| Project | What it does |
+| --- | --- |
+| [**ShareBite BD**](https://github.com/mahamudul-hasan7/shearbitebd) | Bilingual surplus food rescue platform that coordinates donations, pickups, and deliveries across donors, NGOs, and volunteers. Built with Next.js, TypeScript, Prisma, and PostgreSQL. |
+| [**Smart City Complaint Management**](https://github.com/mahamudul-hasan7/smart_city) | Citizens submit and track complaints, while admins assign staff and manage cases. Built with PHP, MySQL, and JavaScript. |
+| [**FYDP Team Website**](https://github.com/mahamudul-hasan7/FYDP-Project-info-and-management-website) | A mobile-first team dashboard built with Next.js and Supabase. |
+| [**NagarAI**](https://github.com/mahamudul-hasan7/NagarAI) | System design and Figma prototypes for a civic issue reporting platform, with mobile and desktop interfaces. |
 
-    exploring: [
-        "Cybersecurity",
-        "Ethical Hacking",
-        "Game Development",
-        "Game & UI Design"
-    ],
+## About Me
 
-    mindset: "Learn → Build → Break → Understand → Improve",
-    goal: "Become a versatile engineer who can build secure and meaningful technology."
-};
-```
+I build web applications and explore UI design, cybersecurity, and game development.
 
-I'm a curious developer who loves turning ideas into real digital products.
+**Tools I use:** JavaScript, TypeScript, React, Next.js, PHP, MySQL, PostgreSQL, and Figma.
 
-My journey is not limited to one field. I want to understand **how software is built, how systems work, how they can be secured, and how technology can create immersive experiences.**
+<p align="center">
+  <img src="./assets/codinggif.gif" width="320" alt="Developer coding animation" />
+</p>
 
-> **Build creatively. Think logically. Secure responsibly. Keep learning.**
-
----
-
-## 🎯 What I'm Focused On
-
-|          💻 Software         |             🌐 Web             |             🛡️ Security            |           🎮 Game Dev          |             🎨 Design            |
-| :--------------------------: | :----------------------------: | :---------------------------------: | :----------------------------: | :------------------------------: |
-| Building useful applications | Modern interactive experiences | Learning cybersecurity fundamentals |   Exploring game development   | Creating better user experiences |
-|        Problem solving       |       Frontend + Backend       |       Ethical hacking mindset       | Gameplay & interactive systems |        UI / visual design        |
-
-
-## 🐍 Contribution Snake
+## Contribution Activity
 
 <div align="center">
 
@@ -103,23 +49,3 @@ My journey is not limited to one field. I want to understand **how software is b
 </picture>
 
 </div>
-
-<div align="center">
-  
-### 💬 Build • Learn • Experiment • Improve
-
-**Thanks for visiting my profile!**
-
-<br/>
-
-<a href="https://github.com/mahamudul-hasan7">
-  <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-*"The goal isn't to know everything — it's to never stop learning."*
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
