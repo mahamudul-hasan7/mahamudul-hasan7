@@ -34,29 +34,15 @@
   <a href="https://mahamud.xyz">Portfolio ↗</a>
 </p>
 
-## Featured Build · ShareBite BD
-
-![ShareBite BD donor dashboard showing an active rescue and donation metrics](./assets/sharebite-donor-dashboard.webp)
-
-*Donor dashboard running locally with sample data.*
-
-A bilingual platform that connects food donors, NGOs, and volunteers to rescue surplus food in Dhaka. Donors list available food, NGOs claim it, and volunteers handle pickup and delivery.
-
-**Built with** Next.js, TypeScript, Prisma, and PostgreSQL.
-
-[View source](https://github.com/mahamudul-hasan7/shearbitebd) · [Run the demo locally](https://github.com/mahamudul-hasan7/shearbitebd#quick-start--installation)
-
-## More Projects
-
-- [**Smart City**](https://github.com/mahamudul-hasan7/smart_city) — Citizens submit and track complaints, and admins assign staff to resolve them.
-- [**FYDP Team Website**](https://github.com/mahamudul-hasan7/FYDP-Project-info-and-management-website) — A mobile-first team dashboard built with Next.js and Supabase.
-- [**NagarAI**](https://github.com/mahamudul-hasan7/NagarAI) — System design and mobile and desktop Figma prototypes for civic issue reporting.
-
 ## About & Tools
 
 I'm a CSE undergraduate in Bangladesh. I build full-stack web apps and explore UI design, cybersecurity, and game development.
 
 **Tools:** JavaScript, TypeScript, React, Next.js, PHP, MySQL, PostgreSQL, and Figma.
+
+## Projects
+
+[ShareBite BD](https://github.com/mahamudul-hasan7/shearbitebd) · [Smart City](https://github.com/mahamudul-hasan7/smart_city) · [FYDP Team Website](https://github.com/mahamudul-hasan7/FYDP-Project-info-and-management-website) · [NagarAI](https://github.com/mahamudul-hasan7/NagarAI)
 
 ## Contribution Activity
 
